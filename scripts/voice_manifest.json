@@ -1,0 +1,1164 @@
+{
+  "project": "bonggu77",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit",
+  "language": "Korean",
+  "voices": {
+    "narrator": {
+      "instruct": "Korean-speaking adult narrator, calm clear storytelling voice with a trace of warm mystery, natural pacing.",
+      "seed": 7701
+    },
+    "bonggu_child": {
+      "instruct": "Korean-speaking curious 11 to 15 year-old boy, light youthful male voice, lively questions and comic sincerity, natural Korean speech.",
+      "seed": 7711
+    },
+    "bonggu_teen": {
+      "instruct": "Korean-speaking teenage boy about 18 years old, bright slightly awkward male voice, quick thoughts and sincere emotion, natural Korean speech.",
+      "seed": 7718
+    },
+    "bonggu_adult": {
+      "instruct": "Korean-speaking adult man in his late twenties or thirties, everyday conversational male voice, dry humor, observant and warm, natural Korean speech.",
+      "seed": 7730
+    },
+    "bonggu_middle": {
+      "instruct": "Korean-speaking middle-aged man aged 49, thoughtful warm male voice, a little weathered, subtle humor and nostalgia, natural Korean speech.",
+      "seed": 7749
+    },
+    "stationmaster": {
+      "instruct": "Korean-speaking middle-aged male rural railway stationmaster in 1988, low dry matter-of-fact voice, reserved and slightly gruff, hints at a secret, short careful pauses, natural Korean speech.",
+      "seed": 7788
+    },
+    "helper": {
+      "instruct": "Korean-speaking adult local resident, distinct friendly conversational voice with practical confidence, natural Korean speech.",
+      "seed": 7790
+    }
+  },
+  "clips": [
+    {
+      "id": "ep01_arrival_0",
+      "voice": "narrator",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/arrival-0.ogg",
+      "text": "1988년 9월 16일. 서울올림픽 개막을 하루 앞둔 저녁."
+    },
+    {
+      "id": "ep01_arrival_1",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/arrival-1.ogg",
+      "text": "할머니 심부름으로 청산역에 왔다. 해 지기 전에 돌아오랬는데…"
+    },
+    {
+      "id": "ep01_ticketGround_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/ticketGround-0.ogg",
+      "text": "종이 승차권이다. 모서리만 젖어 있다."
+    },
+    {
+      "id": "ep01_ticketTake_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/ticketTake-0.ogg",
+      "text": "낡은 승차권을 주웠다. 아직 잉크 냄새가 난다."
+    },
+    {
+      "id": "ep01_ticketInspect_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/ticketInspect-0.ogg",
+      "text": "청산발. 출발 시각은 00:00. …자정에 열차가 다녔나?"
+    },
+    {
+      "id": "ep01_timetable_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/timetable-0.ogg",
+      "text": "청산역 하행 07:10 / 13:25 / 19:40. 막차는 저녁 7시 40분이다."
+    },
+    {
+      "id": "ep01_timetableClue_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/timetableClue-0.ogg",
+      "text": "막차는 19:40. 시간표 어디에도 자정 열차는 없다."
+    },
+    {
+      "id": "ep01_masterTalk_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/masterTalk-0.ogg",
+      "text": "아저씨, 이 역 열차는 어디로 가요?"
+    },
+    {
+      "id": "ep01_masterTalk_1",
+      "voice": "stationmaster",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/masterTalk-1.ogg",
+      "text": "철길 따라 가지 어디로 가."
+    },
+    {
+      "id": "ep01_masterTalk_2",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/masterTalk-2.ogg",
+      "text": "아니, 목적지가 어디냐고요."
+    },
+    {
+      "id": "ep01_masterTalk_3",
+      "voice": "stationmaster",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/masterTalk-3.ogg",
+      "text": "꼬마가 질문이 참 많구나."
+    },
+    {
+      "id": "ep01_masterLook_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/masterLook-0.ogg",
+      "text": "역무원 아저씨는 해가 지는데도 손전등을 켜지 않는다."
+    },
+    {
+      "id": "ep01_coinGive_0",
+      "voice": "stationmaster",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/coinGive-0.ogg",
+      "text": "뇌물은 사양한다. 과자나 사 먹어라."
+    },
+    {
+      "id": "ep01_mapShow_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/mapShow-0.ogg",
+      "text": "이 표는 자정 출발인데요. 시간표에는 그런 열차가 없어요."
+    },
+    {
+      "id": "ep01_mapShow_1",
+      "voice": "stationmaster",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/where.ogg",
+      "text": "…그 표, 어디서 주웠니?"
+    },
+    {
+      "id": "ep01_mapShow_2",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/mapShow-2.ogg",
+      "text": "여기 역 앞이요. 아저씨도 그 열차를 봤어요?"
+    },
+    {
+      "id": "ep01_mapShow_3",
+      "voice": "stationmaster",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/map.ogg",
+      "text": "삼천상회에 가 보렴. 셔터 반쯤 내린 집이다. 이 약도 가져가고."
+    },
+    {
+      "id": "ep01_mapShow_4",
+      "voice": "stationmaster",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/mapShow-4.ogg",
+      "text": "그리고 봉구야. 뒤에서 기적 소리가 나도 돌아보지 말거라."
+    },
+    {
+      "id": "ep01_mapShow_5",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/mapShow-5.ogg",
+      "text": "…아저씨가 내 이름을 어떻게 알지?"
+    },
+    {
+      "id": "ep01_masterEarly_0",
+      "voice": "stationmaster",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/masterEarly-0.ogg",
+      "text": "어디서 난 표니? 표에 뭐라고 쓰여 있는지부터 읽어 봐."
+    },
+    {
+      "id": "ep01_masterTimetable_0",
+      "voice": "stationmaster",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/masterTimetable-0.ogg",
+      "text": "그 시각이 이상하다고? 벽에 시간표가 붙어 있단다."
+    },
+    {
+      "id": "ep01_masterAgain_0",
+      "voice": "stationmaster",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/masterAgain-0.ogg",
+      "text": "약도는 챙겼지? 길 따라 내려가면 삼천상회가 나온다."
+    },
+    {
+      "id": "ep01_doorLook_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/doorLook-0.ogg",
+      "text": "유리 안쪽에 ‘올림픽 관계로 야간 매표 쉽니다’라고 적혀 있다."
+    },
+    {
+      "id": "ep01_doorOpen_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/doorOpen-0.ogg",
+      "text": "안에서 빗장을 걸었다. 매표소도 퇴근은 칼같이 하나 보다."
+    },
+    {
+      "id": "ep01_doorClose_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/doorClose-0.ogg",
+      "text": "이미 닫혔다. 한 번 더 닫는 재주는 없다."
+    },
+    {
+      "id": "ep01_benchLook_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/benchLook-0.ogg",
+      "text": "벤치 밑에 껌이 여섯 개. 일곱 번째는 내가 남긴 것 같다."
+    },
+    {
+      "id": "ep01_benchPush_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/benchPush-0.ogg",
+      "text": "움직이지 않는다. 역시 나는 아직 힘이 부족하다."
+    },
+    {
+      "id": "ep01_stationLook_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/stationLook-0.ogg",
+      "text": "청산역. 색이 바랜 글씨 위로 제비가 둥지를 틀었다."
+    },
+    {
+      "id": "ep01_villageLook_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/villageLook-0.ogg",
+      "text": "마을은 오른쪽이다. 전봇대를 따라 내려가면 된다."
+    },
+    {
+      "id": "ep01_villageEarly_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/villageEarly-0.ogg",
+      "text": "잠깐. 자정 승차권부터 알아보고 가자."
+    },
+    {
+      "id": "ep01_villageExit_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/villageExit-0.ogg",
+      "text": "삼천상회, 셔터 반쯤 내린 집. …뒤는 안 돌아볼 거다."
+    },
+    {
+      "id": "ep01_mapUse_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/mapUse-0.ogg",
+      "text": "전봇대 두 개를 지나 오른쪽. 지도에 빨간 동그라미가 쳐 있다."
+    },
+    {
+      "id": "ep01_mapGive_0",
+      "voice": "stationmaster",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/mapGive-0.ogg",
+      "text": "내가 방금 준 거다. 네가 들고 가야지."
+    },
+    {
+      "id": "ep01_coinUse_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/coinUse-0.ogg",
+      "text": "100원짜리로 열 수 있는 건 자판기 정도다."
+    },
+    {
+      "id": "ep01_ticketUse_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/ticketUse-0.ogg",
+      "text": "종이 승차권이다. 이건 역무원에게 보여주는 게 빠르겠다."
+    },
+    {
+      "id": "ep01_needItem_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/needItem-0.ogg",
+      "text": "인벤토리에서 쓸 물건을 먼저 골라야 한다."
+    },
+    {
+      "id": "ep01_finish_0",
+      "voice": "narrator",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/finish-0.ogg",
+      "text": "멀리서 짧은 기적 소리가 났다."
+    },
+    {
+      "id": "ep01_shopArrival_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/shopArrival-0.ogg",
+      "text": "역무원이 표도 돌려줬다. 삼천상회는 셔터를 반쯤 내린 채 아직 영업 중이다."
+    },
+    {
+      "id": "ep01_backDigits_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/backDigits-0.ogg",
+      "text": "표 뒷면에 0312. 지워진 숫자 아래엔 작은 화물 도장이 있다."
+    },
+    {
+      "id": "ep01_shopLedger_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/shopLedger-0.ogg",
+      "text": "삼천상회 장부. 0312번은 승객이 아니라 우유 상자 배송 번호다."
+    },
+    {
+      "id": "ep01_shopMatch_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/shopMatch-0.ogg",
+      "text": "표의 번호와 장부가 같다. 자정 열차는 화물 배달을 위한 암호였나?"
+    },
+    {
+      "id": "ep01_platformRoad_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/platformRoad-0.ogg",
+      "text": "옛 화물 승강장으로 가 보자. 철길 너머 불빛이 한 번 깜박였다."
+    },
+    {
+      "id": "ep01_cargoRecord_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/cargoRecord-0.ogg",
+      "text": "0312번 인계 기록. 받는 사람은 역무원, 맡긴 사람은 봉구 할머니!"
+    },
+    {
+      "id": "ep01_cargoFinish_0",
+      "voice": "stationmaster",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/cargoFinish-0.ogg",
+      "text": "그날 어머니가 마지막으로 역에 오셨지. 나는 아직도 자정에 기적이 들리는 줄 알았다."
+    },
+    {
+      "id": "ep01_cargoFinish_1",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/cargoFinish-1.ogg",
+      "text": "할머니가 왜 말 안 하셨을까? 집에 가면 먼저 물어봐야겠다."
+    },
+    {
+      "id": "ep01_cargoEarly_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/cargoEarly-0.ogg",
+      "text": "먼저 삼천상회 장부와 표 뒷면의 번호를 맞춰 보자."
+    },
+    {
+      "id": "ep02_opening_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep02/opening-0.ogg",
+      "text": "결승 직전 최고점 기록이 사라졌다! 두 대의 기계부터 구분해야 한다."
+    },
+    {
+      "id": "ep02_clue_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep02/clue-0.ogg",
+      "text": "1등 기계의 흠집은 왼쪽 아래. 사진 속 기록판은 오른쪽 기계 것이다."
+    },
+    {
+      "id": "ep02_taken_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep02/taken-0.ogg",
+      "text": "기록판 번호가 잘린 사진 조각이다."
+    },
+    {
+      "id": "ep02_use_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep02/use-0.ogg",
+      "text": "두 조각을 붙였다. 기록판 번호 204가 선명하다."
+    },
+    {
+      "id": "ep02_fragment_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep02/fragment-0.ogg",
+      "text": "나머지 사진 조각을 찾았다. 두 조각의 찢어진 선이 맞는다."
+    },
+    {
+      "id": "ep02_exit_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep02/exit-0.ogg",
+      "text": "수리 가게로 가자."
+    },
+    {
+      "id": "ep02_early_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep02/early-0.ogg",
+      "text": "먼저 순위 사진과 사진 조각을 확인해야겠다."
+    },
+    {
+      "id": "ep02_clue2_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep02/clue2-0.ogg",
+      "text": "204번 기계는 결승 전날 수리 가게로 옮겨졌다."
+    },
+    {
+      "id": "ep02_finish_0",
+      "voice": "helper",
+      "fx": "clean",
+      "out": "public/assets/voices/ep02/finish-0.ogg",
+      "text": "수리공이 204번 기록판을 돌려줬다. 최고점은 지워진 게 아니라 다른 기계에 있었다."
+    },
+    {
+      "id": "ep02_finish_1",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep02/finish-1.ogg",
+      "text": "이제야 사건의 앞뒤가 맞는다."
+    },
+    {
+      "id": "ep02_finalEarly_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep02/finalEarly-0.ogg",
+      "text": "수리표부터 살펴봐야 한다."
+    },
+    {
+      "id": "ep02_wrong_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep02/wrong-0.ogg",
+      "text": "동전을 주먹으로 넣어도 최고점은 돌아오지 않는다."
+    },
+    {
+      "id": "ep02_needItem_0",
+      "voice": "bonggu_child",
+      "fx": "clean",
+      "out": "public/assets/voices/ep02/needItem-0.ogg",
+      "text": "가방에서 사용할 물건을 먼저 고르자."
+    },
+    {
+      "id": "ep03_opening_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep03/opening-0.ogg",
+      "text": "필통 하나가 바뀌었다. 그 속의 쪽지가 오해를 키우기 전에 주인을 찾자."
+    },
+    {
+      "id": "ep03_clue_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep03/clue-0.ogg",
+      "text": "쪽지에는 문방구 뒤편에서 만나자는 말과 필통 주인의 별명이 적혀 있다."
+    },
+    {
+      "id": "ep03_taken_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep03/taken-0.ogg",
+      "text": "봉구 것과 똑같이 생겼지만 안쪽에 작은 별 스티커가 있다."
+    },
+    {
+      "id": "ep03_use_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep03/use-0.ogg",
+      "text": "자리표의 별명과 쪽지를 대조했다. 필통 주인이 누구인지 알겠다."
+    },
+    {
+      "id": "ep03_fragment_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep03/fragment-0.ogg",
+      "text": "나머지 사진 조각을 찾았다. 두 조각의 찢어진 선이 맞는다."
+    },
+    {
+      "id": "ep03_exit_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep03/exit-0.ogg",
+      "text": "문방구로 가자."
+    },
+    {
+      "id": "ep03_early_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep03/early-0.ogg",
+      "text": "먼저 쪽지와 바뀐 필통을 확인해야겠다."
+    },
+    {
+      "id": "ep03_clue2_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep03/clue2-0.ogg",
+      "text": "별 스티커는 오늘 그 친구가 문방구에서 샀다."
+    },
+    {
+      "id": "ep03_finish_0",
+      "voice": "helper",
+      "fx": "clean",
+      "out": "public/assets/voices/ep03/finish-0.ogg",
+      "text": "필통을 돌려주고 직접 물었다. 쪽지는 봉구에게 쓴 것이 아니었다."
+    },
+    {
+      "id": "ep03_finish_1",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep03/finish-1.ogg",
+      "text": "이제야 사건의 앞뒤가 맞는다."
+    },
+    {
+      "id": "ep03_finalEarly_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep03/finalEarly-0.ogg",
+      "text": "문방구 영수증부터 살펴봐야 한다."
+    },
+    {
+      "id": "ep03_wrong_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep03/wrong-0.ogg",
+      "text": "수능 답을 외워도 필통 주인은 알 수 없다."
+    },
+    {
+      "id": "ep03_needItem_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep03/needItem-0.ogg",
+      "text": "가방에서 사용할 물건을 먼저 고르자."
+    },
+    {
+      "id": "ep04_opening_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep04/opening-0.ogg",
+      "text": "아버지의 통장에 수상한 입금 메모가 남았다. 날짜부터 맞춰 보자."
+    },
+    {
+      "id": "ep04_clue_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep04/clue-0.ogg",
+      "text": "매달 12일 같은 금액이 입금됐다. 출처는 적히지 않았다."
+    },
+    {
+      "id": "ep04_taken_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep04/taken-0.ogg",
+      "text": "시장 상인 이름과 날짜가 12일로 적힌 영수증이다."
+    },
+    {
+      "id": "ep04_use_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep04/use-0.ogg",
+      "text": "영수증과 가계부의 날짜가 맞는다. 아버지는 시장에 다녀오셨다."
+    },
+    {
+      "id": "ep04_fragment_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep04/fragment-0.ogg",
+      "text": "나머지 사진 조각을 찾았다. 두 조각의 찢어진 선이 맞는다."
+    },
+    {
+      "id": "ep04_exit_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep04/exit-0.ogg",
+      "text": "청산 시장으로 가자."
+    },
+    {
+      "id": "ep04_early_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep04/early-0.ogg",
+      "text": "먼저 통장 기록과 낡은 영수증을 확인해야겠다."
+    },
+    {
+      "id": "ep04_clue2_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep04/clue2-0.ogg",
+      "text": "메모에는 동네 아이들 학용품 공동 구매라고 적혀 있다."
+    },
+    {
+      "id": "ep04_finish_0",
+      "voice": "helper",
+      "fx": "clean",
+      "out": "public/assets/voices/ep04/finish-0.ogg",
+      "text": "아버지가 모은 돈은 어려운 이웃의 학용품을 위한 것이었다. 가족에게도 이제 말하기로 했다."
+    },
+    {
+      "id": "ep04_finish_1",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep04/finish-1.ogg",
+      "text": "이제야 사건의 앞뒤가 맞는다."
+    },
+    {
+      "id": "ep04_finalEarly_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep04/finalEarly-0.ogg",
+      "text": "시장 메모부터 살펴봐야 한다."
+    },
+    {
+      "id": "ep04_wrong_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep04/wrong-0.ogg",
+      "text": "통장을 흔들어도 비밀은 떨어지지 않는다."
+    },
+    {
+      "id": "ep04_needItem_0",
+      "voice": "bonggu_teen",
+      "fx": "clean",
+      "out": "public/assets/voices/ep04/needItem-0.ogg",
+      "text": "가방에서 사용할 물건을 먼저 고르자."
+    },
+    {
+      "id": "ep05_opening_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep05/opening-0.ogg",
+      "text": "야간 일지에 낯선 서명이 있다. 유령보다 무서운 건 빠진 인수인계다."
+    },
+    {
+      "id": "ep05_clue_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep05/clue-0.ogg",
+      "text": "아무도 기억하지 못하는 서명은 매번 00:15에 나타났다."
+    },
+    {
+      "id": "ep05_taken_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep05/taken-0.ogg",
+      "text": "인수인계 서랍 속 오래된 창고 열쇠다."
+    },
+    {
+      "id": "ep05_use_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep05/use-0.ogg",
+      "text": "교대표와 일지를 겹치니 서명이 물품 점검 시간과 맞는다."
+    },
+    {
+      "id": "ep05_fragment_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep05/fragment-0.ogg",
+      "text": "나머지 사진 조각을 찾았다. 두 조각의 찢어진 선이 맞는다."
+    },
+    {
+      "id": "ep05_exit_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep05/exit-0.ogg",
+      "text": "창고로 가자."
+    },
+    {
+      "id": "ep05_early_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep05/early-0.ogg",
+      "text": "먼저 교대 일지와 창고 열쇠를 확인해야겠다."
+    },
+    {
+      "id": "ep05_clue2_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep05/clue2-0.ogg",
+      "text": "밤마다 바뀐 물품은 아침 배송을 위해 앞으로 옮겨졌다."
+    },
+    {
+      "id": "ep05_finish_0",
+      "voice": "helper",
+      "fx": "clean",
+      "out": "public/assets/voices/ep05/finish-0.ogg",
+      "text": "보이지 않던 서명의 주인은 새벽 배송을 돕던 계약직 동료였다."
+    },
+    {
+      "id": "ep05_finish_1",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep05/finish-1.ogg",
+      "text": "이제야 사건의 앞뒤가 맞는다."
+    },
+    {
+      "id": "ep05_finalEarly_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep05/finalEarly-0.ogg",
+      "text": "물품 위치표부터 살펴봐야 한다."
+    },
+    {
+      "id": "ep05_wrong_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep05/wrong-0.ogg",
+      "text": "문을 세게 두드려도 야간 수당은 늘지 않는다."
+    },
+    {
+      "id": "ep05_needItem_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep05/needItem-0.ogg",
+      "text": "가방에서 사용할 물건을 먼저 고르자."
+    },
+    {
+      "id": "ep06_opening_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep06/opening-0.ogg",
+      "text": "경기 시작까지 몇 분 안 남았다. TV와 리모컨부터 확인하자."
+    },
+    {
+      "id": "ep06_clue_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep06/clue-0.ogg",
+      "text": "화면 뒤에는 모델명 한빛 88이라고 적혀 있다."
+    },
+    {
+      "id": "ep06_taken_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep06/taken-0.ogg",
+      "text": "자판기 옆에서 찾은 새 AA 건전지 두 개다."
+    },
+    {
+      "id": "ep06_use_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep06/use-0.ogg",
+      "text": "건전지를 넣었지만 버튼 배열이 다르다. 전파사에서 맞는 리모컨을 찾자."
+    },
+    {
+      "id": "ep06_fragment_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep06/fragment-0.ogg",
+      "text": "나머지 사진 조각을 찾았다. 두 조각의 찢어진 선이 맞는다."
+    },
+    {
+      "id": "ep06_exit_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep06/exit-0.ogg",
+      "text": "전파사로 가자."
+    },
+    {
+      "id": "ep06_early_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep06/early-0.ogg",
+      "text": "먼저 TV 모델표와 건전지를 확인해야겠다."
+    },
+    {
+      "id": "ep06_clue2_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep06/clue2-0.ogg",
+      "text": "한빛 88에 맞는 리모컨은 노란 테이프가 붙은 것이다."
+    },
+    {
+      "id": "ep06_finish_0",
+      "voice": "helper",
+      "fx": "clean",
+      "out": "public/assets/voices/ep06/finish-0.ogg",
+      "text": "맞는 리모컨을 받아 채널을 켰다. 동네 사람들이 첫 장면을 함께 봤다."
+    },
+    {
+      "id": "ep06_finish_1",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep06/finish-1.ogg",
+      "text": "이제야 사건의 앞뒤가 맞는다."
+    },
+    {
+      "id": "ep06_finalEarly_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep06/finalEarly-0.ogg",
+      "text": "리모컨 목록부터 살펴봐야 한다."
+    },
+    {
+      "id": "ep06_wrong_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep06/wrong-0.ogg",
+      "text": "응원 함성만으로 채널은 바뀌지 않는다."
+    },
+    {
+      "id": "ep06_needItem_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep06/needItem-0.ogg",
+      "text": "가방에서 사용할 물건을 먼저 고르자."
+    },
+    {
+      "id": "ep07_opening_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep07/opening-0.ogg",
+      "text": "퇴근 직전 문서 한 장이 사라졌다. 프린터가 마지막으로 뱉은 종이를 보자."
+    },
+    {
+      "id": "ep07_clue_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep07/clue-0.ogg",
+      "text": "빠진 문서는 마지막이 아니라 두 번째로 출력됐다."
+    },
+    {
+      "id": "ep07_taken_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep07/taken-0.ogg",
+      "text": "퇴근 직전 누군가 바꿔 놓은 낡은 문서철이다."
+    },
+    {
+      "id": "ep07_use_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep07/use-0.ogg",
+      "text": "출력 순서대로 종이를 맞추니 문서는 버려진 게 아니라 당직실로 갔다."
+    },
+    {
+      "id": "ep07_fragment_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep07/fragment-0.ogg",
+      "text": "나머지 사진 조각을 찾았다. 두 조각의 찢어진 선이 맞는다."
+    },
+    {
+      "id": "ep07_exit_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep07/exit-0.ogg",
+      "text": "당직실로 가자."
+    },
+    {
+      "id": "ep07_early_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep07/early-0.ogg",
+      "text": "먼저 출력 대기표와 바뀐 문서철을 확인해야겠다."
+    },
+    {
+      "id": "ep07_clue2_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep07/clue2-0.ogg",
+      "text": "매일 같은 동료가 남아 책상과 문서철을 정리했다."
+    },
+    {
+      "id": "ep07_finish_0",
+      "voice": "helper",
+      "fx": "clean",
+      "out": "public/assets/voices/ep07/finish-0.ogg",
+      "text": "문서를 찾았다. 동료는 남몰래 부서의 뒷정리를 하고 있었다."
+    },
+    {
+      "id": "ep07_finish_1",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep07/finish-1.ogg",
+      "text": "이제야 사건의 앞뒤가 맞는다."
+    },
+    {
+      "id": "ep07_finalEarly_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep07/finalEarly-0.ogg",
+      "text": "당직 기록부터 살펴봐야 한다."
+    },
+    {
+      "id": "ep07_wrong_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep07/wrong-0.ogg",
+      "text": "프린터를 밀어도 야근은 빨리 끝나지 않는다."
+    },
+    {
+      "id": "ep07_needItem_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep07/needItem-0.ogg",
+      "text": "가방에서 사용할 물건을 먼저 고르자."
+    },
+    {
+      "id": "ep08_opening_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep08/opening-0.ogg",
+      "text": "식 시작 전에 반지 상자가 바뀌었다. 사진과 접수표부터 찾자."
+    },
+    {
+      "id": "ep08_clue_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep08/clue-0.ogg",
+      "text": "반지 상자 사진에는 파란 리본이 묶여 있다."
+    },
+    {
+      "id": "ep08_taken_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep08/taken-0.ogg",
+      "text": "사진관과 예식장의 두 이름이 뒤바뀐 접수표다."
+    },
+    {
+      "id": "ep08_use_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep08/use-0.ogg",
+      "text": "접수표와 리본 색을 맞췄다. 상자 두 개가 서로 바뀌었다."
+    },
+    {
+      "id": "ep08_fragment_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep08/fragment-0.ogg",
+      "text": "나머지 사진 조각을 찾았다. 두 조각의 찢어진 선이 맞는다."
+    },
+    {
+      "id": "ep08_exit_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep08/exit-0.ogg",
+      "text": "사진관으로 가자."
+    },
+    {
+      "id": "ep08_early_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep08/early-0.ogg",
+      "text": "먼저 리본 사진과 접수표를 확인해야겠다."
+    },
+    {
+      "id": "ep08_clue2_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep08/clue2-0.ogg",
+      "text": "원본 사진에 진짜 상자 주인의 이름표가 보인다."
+    },
+    {
+      "id": "ep08_finish_0",
+      "voice": "helper",
+      "fx": "clean",
+      "out": "public/assets/voices/ep08/finish-0.ogg",
+      "text": "사진사와 함께 두 상자를 주인에게 돌려줬다. 봉구 혼자서는 못 찾았을 것이다."
+    },
+    {
+      "id": "ep08_finish_1",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep08/finish-1.ogg",
+      "text": "이제야 사건의 앞뒤가 맞는다."
+    },
+    {
+      "id": "ep08_finalEarly_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep08/finalEarly-0.ogg",
+      "text": "사진 원본부터 살펴봐야 한다."
+    },
+    {
+      "id": "ep08_wrong_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep08/wrong-0.ogg",
+      "text": "빈 상자를 흔들어도 반지는 생기지 않는다."
+    },
+    {
+      "id": "ep08_needItem_0",
+      "voice": "bonggu_adult",
+      "fx": "clean",
+      "out": "public/assets/voices/ep08/needItem-0.ogg",
+      "text": "가방에서 사용할 물건을 먼저 고르자."
+    },
+    {
+      "id": "ep09_opening_0",
+      "voice": "bonggu_middle",
+      "fx": "clean",
+      "out": "public/assets/voices/ep09/opening-0.ogg",
+      "text": "마흔아홉의 봉구가 낡은 표를 다시 발견했다. 그때의 약도와 지금 지도를 맞춰 보자."
+    },
+    {
+      "id": "ep09_clue_0",
+      "voice": "bonggu_middle",
+      "fx": "clean",
+      "out": "public/assets/voices/ep09/clue-0.ogg",
+      "text": "1988년의 자정 승차권. 뒷면의 0312가 아직도 보인다."
+    },
+    {
+      "id": "ep09_taken_0",
+      "voice": "bonggu_middle",
+      "fx": "clean",
+      "out": "public/assets/voices/ep09/taken-0.ogg",
+      "text": "삼천상회로 가는 손그림 약도. 종이만 낡고 길은 남아 있다."
+    },
+    {
+      "id": "ep09_use_0",
+      "voice": "bonggu_middle",
+      "fx": "clean",
+      "out": "public/assets/voices/ep09/use-0.ogg",
+      "text": "약도를 현재 지도에 겹치니 옛 역의 화물 승강장 자리가 보인다."
+    },
+    {
+      "id": "ep09_fragment_0",
+      "voice": "bonggu_middle",
+      "fx": "clean",
+      "out": "public/assets/voices/ep09/fragment-0.ogg",
+      "text": "나머지 사진 조각을 찾았다. 두 조각의 찢어진 선이 맞는다."
+    },
+    {
+      "id": "ep09_exit_0",
+      "voice": "bonggu_middle",
+      "fx": "clean",
+      "out": "public/assets/voices/ep09/exit-0.ogg",
+      "text": "옛 청산역으로 가자."
+    },
+    {
+      "id": "ep09_early_0",
+      "voice": "bonggu_middle",
+      "fx": "clean",
+      "out": "public/assets/voices/ep09/early-0.ogg",
+      "text": "먼저 낡은 승차권과 옛 약도를 확인해야겠다."
+    },
+    {
+      "id": "ep09_clue2_0",
+      "voice": "bonggu_middle",
+      "fx": "clean",
+      "out": "public/assets/voices/ep09/clue2-0.ogg",
+      "text": "옛 승강장은 마을 기억 전시실이 되었다. 0312번 배달 기록도 보관 중이다."
+    },
+    {
+      "id": "ep09_finish_0",
+      "voice": "helper",
+      "fx": "clean",
+      "out": "public/assets/voices/ep09/finish-0.ogg",
+      "text": "봉구는 할머니의 이야기를 다시 읽었다. 그 밤은 끝났고, 기다린 사람들의 삶은 계속됐다."
+    },
+    {
+      "id": "ep09_finish_1",
+      "voice": "bonggu_middle",
+      "fx": "clean",
+      "out": "public/assets/voices/ep09/finish-1.ogg",
+      "text": "이제야 사건의 앞뒤가 맞는다."
+    },
+    {
+      "id": "ep09_finalEarly_0",
+      "voice": "bonggu_middle",
+      "fx": "clean",
+      "out": "public/assets/voices/ep09/finalEarly-0.ogg",
+      "text": "역사 안내판부터 살펴봐야 한다."
+    },
+    {
+      "id": "ep09_wrong_0",
+      "voice": "bonggu_middle",
+      "fx": "clean",
+      "out": "public/assets/voices/ep09/wrong-0.ogg",
+      "text": "세월은 밀어도 돌아가지 않는다."
+    },
+    {
+      "id": "ep09_needItem_0",
+      "voice": "bonggu_middle",
+      "fx": "clean",
+      "out": "public/assets/voices/ep09/needItem-0.ogg",
+      "text": "가방에서 사용할 물건을 먼저 고르자."
+    },
+    {
+      "id": "ep01_ending",
+      "voice": "narrator",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/ending.ogg",
+      "text": "약도를 챙긴 봉구는 삼천상회가 있는 마을로 향했다."
+    },
+    {
+      "id": "ep02_ending",
+      "voice": "narrator",
+      "fx": "clean",
+      "out": "public/assets/voices/ep02/ending.ogg",
+      "text": "수리공이 204번 기록판을 돌려줬다. 최고점은 지워진 게 아니라 다른 기계에 있었다."
+    },
+    {
+      "id": "ep03_ending",
+      "voice": "narrator",
+      "fx": "clean",
+      "out": "public/assets/voices/ep03/ending.ogg",
+      "text": "필통을 돌려주고 직접 물었다. 쪽지는 봉구에게 쓴 것이 아니었다."
+    },
+    {
+      "id": "ep04_ending",
+      "voice": "narrator",
+      "fx": "clean",
+      "out": "public/assets/voices/ep04/ending.ogg",
+      "text": "아버지가 모은 돈은 어려운 이웃의 학용품을 위한 것이었다. 가족에게도 이제 말하기로 했다."
+    },
+    {
+      "id": "ep05_ending",
+      "voice": "narrator",
+      "fx": "clean",
+      "out": "public/assets/voices/ep05/ending.ogg",
+      "text": "보이지 않던 서명의 주인은 새벽 배송을 돕던 계약직 동료였다."
+    },
+    {
+      "id": "ep06_ending",
+      "voice": "narrator",
+      "fx": "clean",
+      "out": "public/assets/voices/ep06/ending.ogg",
+      "text": "맞는 리모컨을 받아 채널을 켰다. 동네 사람들이 첫 장면을 함께 봤다."
+    },
+    {
+      "id": "ep07_ending",
+      "voice": "narrator",
+      "fx": "clean",
+      "out": "public/assets/voices/ep07/ending.ogg",
+      "text": "문서를 찾았다. 동료는 남몰래 부서의 뒷정리를 하고 있었다."
+    },
+    {
+      "id": "ep08_ending",
+      "voice": "narrator",
+      "fx": "clean",
+      "out": "public/assets/voices/ep08/ending.ogg",
+      "text": "사진사와 함께 두 상자를 주인에게 돌려줬다. 봉구 혼자서는 못 찾았을 것이다."
+    },
+    {
+      "id": "ep09_ending",
+      "voice": "narrator",
+      "fx": "clean",
+      "out": "public/assets/voices/ep09/ending.ogg",
+      "text": "봉구는 할머니의 이야기를 다시 읽었다. 그 밤은 끝났고, 기다린 사람들의 삶은 계속됐다."
+    },
+    {
+      "id": "ep01_chapter_0",
+      "voice": "narrator",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/chapter-0.ogg",
+      "text": "약도를 챙긴 봉구는 삼천상회가 있는 마을로 향했다."
+    },
+    {
+      "id": "ep01_chapter_1",
+      "voice": "narrator",
+      "fx": "clean",
+      "out": "public/assets/voices/ep01/chapter-1.ogg",
+      "text": "0312번은 여객표가 아니라 오래된 화물 인계 번호였다. 역무원은 봉구의 할머니를 기다리고 있었다."
+    }
+  ]
+}

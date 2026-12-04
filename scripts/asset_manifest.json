@@ -1,0 +1,17 @@
+{
+  "project": "bonggu77",
+  "model": "z_image_turbo_1.0_q8p.ckpt",
+  "sampler": "UniPC Trailing",
+  "steps": 6,
+  "cfg": 1.0,
+  "images": [
+    {
+      "id": "station-base",
+      "out": "scripts/source_art/station-base.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 19880916,
+      "prompt": "Wide 2:1 establishing scene for an original Korean comic mystery point and click adventure, September 1988 at sunset. Tiny rural Cheongsan railway station with a low one-story cream plaster and dark tiled roof building centered left, old wooden entrance in its middle, railway timetable on the wall immediately right of entrance, wooden bench in the lower left, dirt forecourt in foreground, village road and wooden arrow sign at far right, purple mountains, distant local train, telegraph pole and glowing amber lamps. Warm orange and violet dusk, wistful but subtly uncanny, detailed hand-painted 1990s VGA computer game pixel art, 256 color dithered look, clear readable silhouettes, straight-on side view, no people, no foreground character, no UI, no cursor, no legible text, no watermark. Keep main station sign near x=260 y=110, door near x=255 y=177, timetable near x=340 y=170, bench near x=140 y=195, village sign near x=580 y=190 in a 640x320 layout."
+    }
+  ]
+}

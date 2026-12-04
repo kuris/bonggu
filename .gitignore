@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+scripts/vendor/
+scripts/.voice_cache.json
+tools/yue_out/
+screenshots/
+*.log

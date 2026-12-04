@@ -1,0 +1,337 @@
+{
+  "project": "bonggu77",
+  "model": "z_image_turbo_1.0_q8p.ckpt",
+  "sampler": "UniPC Trailing",
+  "steps": 6,
+  "cfg": 1.0,
+  "images": [
+    {
+      "id": "ep01-shop",
+      "out": "scripts/source_art/ep01-shop.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771900,
+      "prompt": "Wide straight-on 2:1 point and click background, 1988 rural Korean neighborhood general store Samcheon Sanghoe, half lowered metal shutter, warm amber interior, ledger on left counter, cash desk at center, old cargo platform path at far right, dusk outside. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep01-platform",
+      "out": "scripts/source_art/ep01-platform.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771901,
+      "prompt": "Wide straight-on 2:1 point and click background, 1988 abandoned freight railway platform at violet sunset, ledger records on wall left, stacked wooden cargo crates center, railway stationmaster standing area open at right, mysterious distant train lamp. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep02-first",
+      "out": "scripts/source_art/ep02-first.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771902,
+      "prompt": "Wide straight-on 2:1 point and click background, 1992 colorful Korean neighborhood video arcade, two distinct upright game cabinets with scratched corners, score photograph displayed on left wall, torn photograph scrap on center table, repair shop exit at far right. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep02-second",
+      "out": "scripts/source_art/ep02-second.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771903,
+      "prompt": "Wide straight-on 2:1 point and click background, 1992 small electronics repair shop, numbered score boards and repair tickets pinned on left, workbench with open arcade cabinet center, technician standing area at right. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep03-first",
+      "out": "scripts/source_art/ep03-first.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771904,
+      "prompt": "Wide straight-on 2:1 point and click background, 1995 Korean high school classroom before college exams, handwritten note pinned left, pencil case on center desk, seating chart at center right, corridor door at far right. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep03-second",
+      "out": "scripts/source_art/ep03-second.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771905,
+      "prompt": "Wide straight-on 2:1 point and click background, 1995 cozy Korean stationery shop, paper receipt left, shelves of pencils and star stickers, school friend standing area at right. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep04-first",
+      "out": "scripts/source_art/ep04-first.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771906,
+      "prompt": "Wide straight-on 2:1 point and click background, 1997 modest Korean family home during financial crisis, savings bank passbook on left table, worn market receipt on center table, family ledger at center right, market door far right. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep04-second",
+      "out": "scripts/source_art/ep04-second.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771907,
+      "prompt": "Wide straight-on 2:1 point and click background, 1997 small Korean traditional market stall at dusk, vendor memo left, stacked school notebooks, merchant standing area at right, warm and humane mood. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep05-first",
+      "out": "scripts/source_art/ep05-first.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771908,
+      "prompt": "Wide straight-on 2:1 point and click background, 2001 overnight work office, shift log on left desk, old warehouse key in center, schedule board center right, warehouse door far right, fluorescent lights. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep05-second",
+      "out": "scripts/source_art/ep05-second.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771909,
+      "prompt": "Wide straight-on 2:1 point and click background, 2001 dim warehouse, item location list left, orderly boxes and handcart, coworker standing area at right, blue night light and warm desk lamp. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep06-first",
+      "out": "scripts/source_art/ep06-first.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771910,
+      "prompt": "Wide straight-on 2:1 point and click background, 2002 Korean neighborhood pub decorated for football viewing, old CRT television model tag on left, two AA batteries on center table, worn remote control center right, electronics store exit far right. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep06-second",
+      "out": "scripts/source_art/ep06-second.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771911,
+      "prompt": "Wide straight-on 2:1 point and click background, 2002 electronics repair shop, remote control compatibility list left, rows of remotes with colored tape, repair shop owner standing area at right, playful anticipation of football match. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep07-first",
+      "out": "scripts/source_art/ep07-first.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771912,
+      "prompt": "Wide straight-on 2:1 point and click background, 2005 Korean office at closing time, printer queue sheet left, misplaced document folder on desk center, printer center right, night duty room door far right. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep07-second",
+      "out": "scripts/source_art/ep07-second.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771913,
+      "prompt": "Wide straight-on 2:1 point and click background, 2005 quiet night duty room, duty log left, neatly stacked files, helpful coworker standing area at right, warm desk light in dark office. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep08-first",
+      "out": "scripts/source_art/ep08-first.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771914,
+      "prompt": "Wide straight-on 2:1 point and click background, 2009 wedding waiting room, ribbon photograph left, reception ticket on table center, empty ring box center right, photography studio exit far right. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep08-second",
+      "out": "scripts/source_art/ep08-second.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771915,
+      "prompt": "Wide straight-on 2:1 point and click background, 2009 small wedding photography studio, original film contact sheet left, two differently ribboned ring boxes, photographer standing area at right, warm comic bustle. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep09-first",
+      "out": "scripts/source_art/ep09-first.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771916,
+      "prompt": "Wide straight-on 2:1 point and click background, 2026 middle aged Korean man home, old midnight ticket left, faded hand-drawn village map on center table, current map center right, former station path far right, reflective warm light. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "ep09-second",
+      "out": "scripts/source_art/ep09-second.png",
+      "width": 1024,
+      "height": 512,
+      "seed": 771917,
+      "prompt": "Wide straight-on 2:1 point and click background, 2026 preserved old Cheongsan rural railway station converted to village memory exhibit, 1988 freight record displayed on left, old sign and train memorabilia, curator standing area at right, hopeful dusk. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Keep foreground walkable at bottom. Distinct interactive clue at x=140 y=185, small loose item at x=250 y=205, puzzle prop at x=365 y=185, exit at x=575 y=195 in 640x320 coordinates. No people."
+    },
+    {
+      "id": "bonggu-1988",
+      "out": "scripts/source_art/bonggu-1988.png",
+      "width": 512,
+      "height": 512,
+      "seed": 772100,
+      "prompt": "One full body standing character sprite concept, Korean 11-year-old boy in 1988, dark tousled hair, curious face, olive brown jacket, blue trousers, small green shoulder satchel, centered with generous blank space around entire silhouette on pure white background. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Side three-quarter view facing right. Single person only, one pose, no scene, no floor, no shadow, no text."
+    },
+    {
+      "id": "stationmaster",
+      "out": "scripts/source_art/stationmaster.png",
+      "width": 512,
+      "height": 512,
+      "seed": 772101,
+      "prompt": "One full body standing character sprite concept, Korean middle-aged male rural railway stationmaster in 1988, dark navy uniform and cap, reserved expression, small mustache, centered with generous blank space around entire silhouette on pure white background. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Side three-quarter view facing right. Single person only, one pose, no scene, no floor, no shadow, no text."
+    },
+    {
+      "id": "bonggu-1992",
+      "out": "scripts/source_art/bonggu-1992.png",
+      "width": 512,
+      "height": 512,
+      "seed": 772102,
+      "prompt": "One full body standing character sprite concept, Korean 15-year-old boy in 1992, dark tousled hair, casual arcade jacket, blue trousers, mischievous curious expression, centered with generous blank space around entire silhouette on pure white background. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Side three-quarter view facing right. Single person only, one pose, no scene, no floor, no shadow, no text."
+    },
+    {
+      "id": "bonggu-1995",
+      "out": "scripts/source_art/bonggu-1995.png",
+      "width": 512,
+      "height": 512,
+      "seed": 772103,
+      "prompt": "One full body standing character sprite concept, Korean 18-year-old high-school boy in 1995, dark hair, loose school jacket, pencil case, awkward sincere expression, centered with generous blank space around entire silhouette on pure white background. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Side three-quarter view facing right. Single person only, one pose, no scene, no floor, no shadow, no text."
+    },
+    {
+      "id": "bonggu-1997",
+      "out": "scripts/source_art/bonggu-1997.png",
+      "width": 512,
+      "height": 512,
+      "seed": 772104,
+      "prompt": "One full body standing character sprite concept, Korean 20-year-old young man in 1997, casual earth-tone jacket, watchful expression, centered with generous blank space around entire silhouette on pure white background. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Side three-quarter view facing right. Single person only, one pose, no scene, no floor, no shadow, no text."
+    },
+    {
+      "id": "bonggu-2001",
+      "out": "scripts/source_art/bonggu-2001.png",
+      "width": 512,
+      "height": 512,
+      "seed": 772105,
+      "prompt": "One full body standing character sprite concept, Korean 24-year-old man in 2001, practical work clothes, alert tired eyes, centered with generous blank space around entire silhouette on pure white background. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Side three-quarter view facing right. Single person only, one pose, no scene, no floor, no shadow, no text."
+    },
+    {
+      "id": "bonggu-2002",
+      "out": "scripts/source_art/bonggu-2002.png",
+      "width": 512,
+      "height": 512,
+      "seed": 772106,
+      "prompt": "One full body standing character sprite concept, Korean 25-year-old man in 2002, red football fan shirt, bright comic expression, centered with generous blank space around entire silhouette on pure white background. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Side three-quarter view facing right. Single person only, one pose, no scene, no floor, no shadow, no text."
+    },
+    {
+      "id": "bonggu-2005",
+      "out": "scripts/source_art/bonggu-2005.png",
+      "width": 512,
+      "height": 512,
+      "seed": 772107,
+      "prompt": "One full body standing character sprite concept, Korean 28-year-old office worker in 2005, untucked work shirt and slacks, dry amused expression, centered with generous blank space around entire silhouette on pure white background. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Side three-quarter view facing right. Single person only, one pose, no scene, no floor, no shadow, no text."
+    },
+    {
+      "id": "bonggu-2009",
+      "out": "scripts/source_art/bonggu-2009.png",
+      "width": 512,
+      "height": 512,
+      "seed": 772108,
+      "prompt": "One full body standing character sprite concept, Korean 32-year-old man in 2009, wedding guest suit, earnest slightly frazzled expression, centered with generous blank space around entire silhouette on pure white background. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Side three-quarter view facing right. Single person only, one pose, no scene, no floor, no shadow, no text."
+    },
+    {
+      "id": "bonggu-2026",
+      "out": "scripts/source_art/bonggu-2026.png",
+      "width": 512,
+      "height": 512,
+      "seed": 772109,
+      "prompt": "One full body standing character sprite concept, Korean 49-year-old man in 2026, a few gray hairs, casual jacket, warm thoughtful expression, centered with generous blank space around entire silhouette on pure white background. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Side three-quarter view facing right. Single person only, one pose, no scene, no floor, no shadow, no text."
+    },
+    {
+      "id": "item-ticket",
+      "out": "scripts/source_art/item-ticket.png",
+      "width": 384,
+      "height": 384,
+      "seed": 772300,
+      "prompt": "One isolated pixel-art inventory object, worn small 1988 Korean rural railway paper ticket with faded midnight stamp, no legible writing, centered on pure white background with ample margin. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Exactly one object, no hand, no person, no scene, no shadow, no text."
+    },
+    {
+      "id": "item-coin",
+      "out": "scripts/source_art/item-coin.png",
+      "width": 384,
+      "height": 384,
+      "seed": 772301,
+      "prompt": "One isolated pixel-art inventory object, 1988 Korean 100 won metal coin, seen from above, no legible writing, centered on pure white background with ample margin. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Exactly one object, no hand, no person, no scene, no shadow, no text."
+    },
+    {
+      "id": "item-map",
+      "out": "scripts/source_art/item-map.png",
+      "width": 384,
+      "height": 384,
+      "seed": 772302,
+      "prompt": "One isolated pixel-art inventory object, folded hand drawn 1988 rural village paper map with red circle, no legible writing, centered on pure white background with ample margin. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Exactly one object, no hand, no person, no scene, no shadow, no text."
+    },
+    {
+      "id": "item-ep02-photo",
+      "out": "scripts/source_art/item-ep02-photo.png",
+      "width": 384,
+      "height": 384,
+      "seed": 772303,
+      "prompt": "One isolated pixel-art inventory object, torn half of a 1992 arcade high-score photograph, centered on pure white background with ample margin. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Exactly one object, no hand, no person, no scene, no shadow, no text."
+    },
+    {
+      "id": "item-ep02-fragment",
+      "out": "scripts/source_art/item-ep02-fragment.png",
+      "width": 384,
+      "height": 384,
+      "seed": 772304,
+      "prompt": "One isolated pixel-art inventory object, other torn half of a 1992 arcade high-score photograph, centered on pure white background with ample margin. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Exactly one object, no hand, no person, no scene, no shadow, no text."
+    },
+    {
+      "id": "item-ep02-combined",
+      "out": "scripts/source_art/item-ep02-combined.png",
+      "width": 384,
+      "height": 384,
+      "seed": 772305,
+      "prompt": "One isolated pixel-art inventory object, two halves of a 1992 arcade high-score photograph neatly joined, centered on pure white background with ample margin. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Exactly one object, no hand, no person, no scene, no shadow, no text."
+    },
+    {
+      "id": "item-ep03-case",
+      "out": "scripts/source_art/item-ep03-case.png",
+      "width": 384,
+      "height": 384,
+      "seed": 772306,
+      "prompt": "One isolated pixel-art inventory object, 1995 school pencil case with tiny star sticker, centered on pure white background with ample margin. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Exactly one object, no hand, no person, no scene, no shadow, no text."
+    },
+    {
+      "id": "item-ep04-receipt",
+      "out": "scripts/source_art/item-ep04-receipt.png",
+      "width": 384,
+      "height": 384,
+      "seed": 772307,
+      "prompt": "One isolated pixel-art inventory object, 1997 Korean market paper receipt, faded ink, centered on pure white background with ample margin. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Exactly one object, no hand, no person, no scene, no shadow, no text."
+    },
+    {
+      "id": "item-ep05-key",
+      "out": "scripts/source_art/item-ep05-key.png",
+      "width": 384,
+      "height": 384,
+      "seed": 772308,
+      "prompt": "One isolated pixel-art inventory object, 2001 old brass warehouse key, centered on pure white background with ample margin. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Exactly one object, no hand, no person, no scene, no shadow, no text."
+    },
+    {
+      "id": "item-ep06-battery",
+      "out": "scripts/source_art/item-ep06-battery.png",
+      "width": 384,
+      "height": 384,
+      "seed": 772309,
+      "prompt": "One isolated pixel-art inventory object, two AA batteries from 2002, centered on pure white background with ample margin. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Exactly one object, no hand, no person, no scene, no shadow, no text."
+    },
+    {
+      "id": "item-ep07-folder",
+      "out": "scripts/source_art/item-ep07-folder.png",
+      "width": 384,
+      "height": 384,
+      "seed": 772310,
+      "prompt": "One isolated pixel-art inventory object, 2005 worn office document folder, centered on pure white background with ample margin. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Exactly one object, no hand, no person, no scene, no shadow, no text."
+    },
+    {
+      "id": "item-ep08-ticket",
+      "out": "scripts/source_art/item-ep08-ticket.png",
+      "width": 384,
+      "height": 384,
+      "seed": 772311,
+      "prompt": "One isolated pixel-art inventory object, 2009 wedding photography reception slip with blue ribbon, centered on pure white background with ample margin. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Exactly one object, no hand, no person, no scene, no shadow, no text."
+    },
+    {
+      "id": "item-ep09-map",
+      "out": "scripts/source_art/item-ep09-map.png",
+      "width": 384,
+      "height": 384,
+      "seed": 772312,
+      "prompt": "One isolated pixel-art inventory object, aged 1988 hand drawn village map rediscovered in 2026, centered on pure white background with ample margin. Original hand-painted 1990s Korean DOS VGA adventure game pixel art, 256-color dither, clean readable silhouettes, imaginative comic mystery, beautiful backgrounds, late afternoon or warm indoor practical light, no UI, no cursor, no watermark, no borrowed game characters, no logos, no legible writing. Exactly one object, no hand, no person, no scene, no shadow, no text."
+    }
+  ]
+}
