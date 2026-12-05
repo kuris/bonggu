@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Original FM-style loops when YuE score synthesis is unavailable on this machine."""
+"""Original era-inspired loops for BONGGU 77.
+
+Each loop is an original composition.  The presets parody period texture and
+arrangement conventions without quoting a recognizable melody.
+"""
 from pathlib import Path
 import subprocess
 import numpy as np
@@ -38,7 +42,7 @@ def add(buf,note,start,dur,volume,kind,period):
     for offset in (start_sample-round(period*SR),start_sample,start_sample+round(period*SR)):
         lo=max(0,offset);hi=min(len(buf),offset+count)
         if hi>lo:buf[lo:hi]+=sig[lo-offset:hi-offset]
-def render(name,tempo,melody,chords,bass,mode='title'):
+def render(name,tempo,melody,chords,bass,mode='title',style='fm'):
     beat=60/tempo;period=len(chords)*4*beat
     n=round(period*SR)
     left=np.zeros(n,dtype=np.float32)
@@ -49,12 +53,38 @@ def render(name,tempo,melody,chords,bass,mode='title'):
         add(left,bass[bar],bar*4*beat,3.4*beat,.09 if mode=='station' else .10,'bass',period)
         if mode=='title':
             for step in range(8):
-                add(right,chord[step%len(chord)],(bar*4+step*.5)*beat,.35*beat,.026,'bell',period)
+                arp_kind = 'fm' if style in ('arcade', 'stadium', 'office') else 'bell'
+                add(right,chord[step%len(chord)],(bar*4+step*.5)*beat,.35*beat,.026,arp_kind,period)
     for step,note in enumerate(melody):
         if note=='-':continue
         start=step*.5*beat
-        add(left,note,start,.43*beat,.12 if mode=='title' else .085,'fm' if mode=='title' else 'bell',period)
-        add(right,note,start+.012,.41*beat,.085 if mode=='title' else .063,'fm' if mode=='title' else 'bell',period)
+        melody_kind = 'fm' if style in ('arcade', 'stadium', 'office') else ('bell' if mode != 'title' else 'fm')
+        add(left,note,start,.43*beat,.12 if mode=='title' else .085,melody_kind,period)
+        add(right,note,start+.012,.41*beat,.085 if mode=='title' else .063,melody_kind,period)
+    # Small era-signature pulses: drum-machine ticks for the late 90s/2000s,
+    # gated noise for the 1988/1992 game-console palette, and soft wood hits
+    # for the railway and reflective tracks.
+    if style in ('arcade', 'office', 'stadium'):
+        rng = np.random.default_rng(77100 + len(name))
+        for bar in range(len(chords)):
+            for beat_index in range(4):
+                start = round((bar * 4 + beat_index) * beat * SR)
+                length = round(.045 * SR)
+                indices = (np.arange(length) + start) % n
+                env = np.exp(-np.arange(length) / SR * 72)
+                click = rng.standard_normal(length).astype(np.float32) * env
+                strength = .009 if beat_index % 2 else .015
+                left[indices] += click * strength
+                right[indices] += click * strength * .82
+    elif style in ('rail', 'memory'):
+        for bar in range(len(chords)):
+            start = round((bar * 4 + 3.5) * beat * SR)
+            length = round(.08 * SR)
+            indices = (np.arange(length) + start) % n
+            env = np.exp(-np.arange(length) / SR * 36)
+            wood = np.sin(2 * np.pi * 160 * np.arange(length) / SR) * env
+            left[indices] += wood * .010
+            right[indices] += wood * .007
     # Repeating stereo slap and room reflections use wraparound, preserving the loop boundary.
     left+=np.roll(right,round(.11*SR))*.19
     right+=np.roll(left,round(.17*SR))*.16
@@ -84,7 +114,7 @@ title_melody=['G5','-','E5','G5','C6','-','B5','G5','Ab5','-','G5','Eb5','C5','-
               'A5','-','G5','F5','E5','-','D5','C5','D5','-','F5','A5','G5','-','-','-',
               'G5','-','E5','G5','C6','-','D6','C6','B5','-','G5','Eb5','C5','-','Eb5','G5',
               'A5','-','C6','A5','F5','-','A5','G5','B5','-','D6','B5','C6','-','-','-']
-render('title',120,title_melody,title_chords,['C2','Ab1','F1','G1','C2','Ab1','D2','G1'])
+render('title',118,title_melody,title_chords,['C2','Ab1','F1','G1','C2','Ab1','D2','G1'],'title','arcade')
 
 station_chords=[('A3','C4','E4'),('F3','A3','C4'),('D3','F3','A3'),('E3','G3','B3'),
                 ('A3','C4','E4'),('G3','B3','D4'),('F3','A3','C4'),('E3','G3','B3')]
@@ -92,17 +122,17 @@ station_melody=['E5','-','-','C5','A4','-','-','-','C5','-','-','A4','F4','-','-
                 'D5','-','C5','-','A4','-','-','-','B4','-','-','G4','E4','-','-','-',
                 'C5','-','-','E5','A4','-','-','-','B4','-','G4','-','D5','-','-','-',
                 'C5','-','A4','-','F4','-','-','-','B4','-','G4','-','E4','-','-','-']
-render('station',80,station_melody,station_chords,['A2','F2','D2','E2','A2','G2','F2','E2'],'station')
+render('station',78,station_melody,station_chords,['A2','F2','D2','E2','A2','G2','F2','E2'],'station','rail')
 
 variants=[
- ('ep02',112,['E5','G5','A5','-']*16,[('A3','C4','E4'),('G3','B3','D4'),('F3','A3','C4'),('E3','G3','B3')]*2,['A2','G2','F2','E2']*2),
- ('ep03',96,['C5','-','E5','-','D5','-','G4','-']*8,[('C4','E4','G4'),('A3','C4','E4'),('F3','A3','C4'),('G3','B3','D4')]*2,['C2','A1','F1','G1']*2),
- ('ep04',82,['A4','-','C5','-','E5','-','C5','-']*8,station_chords,['A2','F2','D2','E2']*2),
- ('ep05',88,['E4','-','G4','-','B4','-','G4','-']*8,[('E3','G3','B3'),('C3','E3','G3'),('D3','F3','A3'),('B2','D3','F3')]*2,['E2','C2','D2','B1']*2),
- ('ep06',122,['G5','-','A5','-','C6','-','A5','-']*8,[('C4','E4','G4'),('F3','A3','C4'),('G3','B3','D4'),('C4','E4','G4')]*2,['C2','F2','G2','C2']*2),
- ('ep07',92,['D5','-','F5','-','A4','-','-','-']*8,[('D3','F3','A3'),('Bb3','D4','F4'),('G3','Bb3','D4'),('A3','C4','E4')]*2,['D2','Bb1','G1','A1']*2),
- ('ep08',104,['E5','-','G5','-','A5','-','G5','-']*8,[('F3','A3','C4'),('C4','E4','G4'),('D3','F3','A3'),('G3','B3','D4')]*2,['F2','C2','D2','G2']*2),
- ('ep09',84,['E5','-','C5','-','A4','-','-','-']*8,station_chords,['A2','F2','D2','E2']*2),
+ ('ep02',126,['E5','G5','A5','C6','A5','G5','E5','-']*8,[('A3','C4','E4'),('G3','B3','D4'),('F3','A3','C4'),('E3','G3','B3')]*2,['A2','G2','F2','E2']*2,'arcade'),
+ ('ep03',96,['C5','-','E5','G5','E5','-','D5','-']*8,[('C4','E4','G4'),('A3','C4','E4'),('F3','A3','C4'),('G3','B3','D4')]*2,['C2','A1','F1','G1']*2,'school'),
+ ('ep04',84,['A4','C5','E5','-','C5','A4','G4','-']*8,station_chords,['A2','F2','D2','E2']*2,'citypop'),
+ ('ep05',88,['E4','-','G4','B4','-','G4','E4','-']*8,[('E3','G3','B3'),('C3','E3','G3'),('D3','F3','A3'),('B2','D3','F3')]*2,['E2','C2','D2','B1']*2,'night'),
+ ('ep06',124,['G5','G5','A5','C6','A5','G5','E5','-']*8,[('C4','E4','G4'),('F3','A3','C4'),('G3','B3','D4'),('C4','E4','G4')]*2,['C2','F2','G2','C2']*2,'stadium'),
+ ('ep07',94,['D5','-','F5','A5','-','F5','D5','-']*8,[('D3','F3','A3'),('Bb3','D4','F4'),('G3','Bb3','D4'),('A3','C4','E4')]*2,['D2','Bb1','G1','A1']*2,'office'),
+ ('ep08',104,['E5','G5','A5','-','G5','E5','D5','-']*8,[('F3','A3','C4'),('C4','E4','G4'),('D3','F3','A3'),('G3','B3','D4')]*2,['F2','C2','D2','G2']*2,'wedding'),
+ ('ep09',82,['E5','-','C5','A4','-','C5','E5','-']*8,station_chords,['A2','F2','D2','E2']*2,'memory'),
 ]
-for name,tempo,melody,chords,bass in variants:
-    render(name,tempo,melody,chords,bass,'station' if name in ('ep04','ep05','ep07','ep09') else 'title')
+for name,tempo,melody,chords,bass,style in variants:
+    render(name,tempo,melody,chords,bass,'station' if name in ('ep04','ep05','ep07','ep09') else 'title',style)
