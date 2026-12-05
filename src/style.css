@@ -149,6 +149,21 @@ input[type="range"],input[type="checkbox"]{accent-color:#db9166}
 .modern-episode .guided-target{background:#d3a65722;box-shadow:inset 0 0 0 2px #f6d28b,0 0 24px #f1c36c55}
 .modern-episode .guided-target::after{border:0;box-shadow:none}
 .modern-episode .sprite{filter:drop-shadow(0 6px 5px #06111a88)}
+.modern-episode .sprite-moving .sprite-sheet{animation:modern-walk-bob 320ms ease-in-out infinite}
+.modern-episode .sprite-moving .sprite-shadow{animation:modern-walk-shadow 320ms ease-in-out infinite}
+@keyframes modern-walk-bob{
+  0%,100%{transform:translateY(0) scaleX(1)}
+  50%{transform:translateY(-2px) scaleX(1)}
+}
+@keyframes modern-walk-shadow{
+  0%,100%{transform:scaleX(1);opacity:.55}
+  50%{transform:scaleX(.88);opacity:.38}
+}
+.modern-episode .sprite-moving .sprite-sheet.face-left{animation-name:modern-walk-bob-left}
+@keyframes modern-walk-bob-left{
+  0%,100%{transform:translateY(0) scaleX(-1)}
+  50%{transform:translateY(-2px) scaleX(-1)}
+}
 .modern-episode .dialogue{height:54px;flex-basis:54px;padding:0 14px;background:linear-gradient(90deg,#10222eF2,#152f38F2);border-top-color:#4f8f98;border-bottom-color:#274b58;backdrop-filter:blur(8px)}
 .modern-episode .dialogue-line{font-size:14px;line-height:1.3;color:#eef3e8;gap:11px}
 .modern-episode .dialogue-line b{color:#9ed9d2}

@@ -37,9 +37,10 @@ export function Sprite({actor, position, mode, facing=1, zIndex}: {
     return () => window.clearInterval(timer)
   }, [frames])
   const art = actor[mode] ?? actor.idle
-  return <div className="sprite" style={{left:position[0], top:position[1], width:actor.size[0], height:actor.size[1], zIndex}}>
+  const moving = mode === 'walk'
+  return <div className={`sprite${moving ? ' sprite-moving' : ''}`} style={{left:position[0], top:position[1], width:actor.size[0], height:actor.size[1], zIndex}}>
     <div className="sprite-shadow"/>
-    <div className="sprite-sheet" style={{transform:`scaleX(${facing})`}}>
+    <div className={`sprite-sheet face-${facing === 1 ? 'right' : 'left'}`}>
       <Bitmap art={art} style={{width:`${frames*100}%`, height:'100%', left:`${-(frame%frames)*100}%`}}/>
     </div>
   </div>

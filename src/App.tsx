@@ -128,7 +128,12 @@ export default function App() {
     const step = (now:number) => {
       const elapsed = now-start
       const fraction = Math.min(elapsed/duration,1)
-      const point: Point = [from[0]+(destination[0]-from[0])*fraction, from[1]+(destination[1]-from[1])*fraction]
+      // Ease into and out of a walk so the character does not snap to a
+      // constant-speed stop when the destination is reached.
+      const eased = fraction < 0.5
+        ? 4*fraction*fraction*fraction
+        : 1-Math.pow(-2*fraction+2,3)/2
+      const point: Point = [from[0]+(destination[0]-from[0])*eased, from[1]+(destination[1]-from[1])*eased]
       coordinates(point,direction)
       if (fraction < 1) {
         if (elapsed-lastStep > 250) {
