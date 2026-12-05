@@ -13,7 +13,7 @@ export function ThreeStation({position, moving}: {position:Point; moving:boolean
     const root = host.current
     const scene = new THREE.Scene(); scene.background = new THREE.Color('#091015')
     const camera = new THREE.OrthographicCamera(-8.8,8.8,4.4,-4.4,.1,100)
-    camera.position.set(7.2,-20,6.4); camera.lookAt(0,0.8,1.35)
+    camera.position.set(7.2,6.4,-20); camera.lookAt(0,1.35,0.8)
     let renderer: THREE.WebGLRenderer
     try { renderer = new THREE.WebGLRenderer({antialias:true, alpha:false}) }
     catch { setSupported(false); return }
@@ -42,7 +42,7 @@ export function ThreeStation({position, moving}: {position:Point; moving:boolean
   }, [])
   useEffect(() => {
     if (!target.current) return
-    target.current.set((position[0]-320)/45,(270-position[1])/18,1.1)
+    target.current.set((position[0]-320)/45,1.1,(270-position[1])/18)
     if (player.current) player.current.material.opacity = moving ? .92 : 1
   }, [position,moving])
   return <div className="three-station" ref={host} aria-hidden="true">

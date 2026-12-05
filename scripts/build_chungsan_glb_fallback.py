@@ -12,7 +12,8 @@ def box(name, loc, half, material, hidden=False):
     if hidden:
         nodes.append({'name':name,'extras':{'interactionMarker':True}}); return
     x,y,z=loc; a,b,c=half
-    p=[x-a,y-b,z-c,x+a,y-b,z-c,x+a,y+b,z-c,x-a,y+b,z-c,x-a,y-b,z+c,x+a,y-b,z+c,x+a,y+b,z+c,x-a,y+b,z+c]
+    # glTF is Y-up; the blockout authoring coordinates use Z-up.
+    p=[x-a,z-c,y-b,x+a,z-c,y-b,x+a,z-c,y+b,x-a,z-c,y+b,x-a,z+c,y-b,x+a,z+c,y-b,x+a,z+c,y+b,x-a,z+c,y+b]
     primitives.append((p,[v for f in faces for v in f],material)); nodes.append({'name':name})
 
 box('WalkableGround',(0,0,-.12),(7.4,4,.12),4); box('PlatformEdge',(0,-3.45,.12),(7.4,.12,.24),4)
