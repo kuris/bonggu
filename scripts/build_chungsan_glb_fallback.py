@@ -19,6 +19,8 @@ def box(name, loc, half, material, hidden=False):
 box('WalkableGround',(0,0,-.12),(7.4,4,.12),4); box('PlatformEdge',(0,-3.45,.12),(7.4,.12,.24),4)
 box('GrassBank',(-5.8,1.8,.05),(1.3,2,.08),7); box('GrassBank',(5.9,1.8,.05),(1.1,2,.08),7)
 box('StationBuilding',(0,2.25,1.65),(4.7,1.45,1.65),0); box('StationRoof',(0,2.25,3.42),(5.15,1.75,.18),1); box('StationRoofCap',(0,2.25,3.72),(4.65,1.52,.12),1)
+box('StationSign',(0,.62,2.85),(1.45,.08,.22),2); box('StationSignGlow',(0,.50,2.85),(1.18,.03,.12),6)
+for x in (-4.35,4.35): box('FacadePillar',(x,.70,1.65),(.12,.12,1.65),2)
 for x in (-3.25,3.25):
     box('Window',(x,.76,1.85),(.72,.05,.72),3); box('WindowFrameV',(x,.69,1.85),(.06,.08,.76),2); box('WindowFrameH',(x,.69,1.85),(.76,.08,.06),2)
 box('Door',(0,.72,1.3),(1,.07,1.3),2); box('DoorLight',(0,.62,2.2),(.72,.05,.36),3)

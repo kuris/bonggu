@@ -148,6 +148,19 @@ export default function App() {
     }
     frame.current = requestAnimationFrame(step)
   }
+  useEffect(() => {
+    if (screen !== 'game' || !progress || progress.complete || !scene.model || progress.dialogue || modal) return
+    const onKey = (event:KeyboardEvent) => {
+      const key = event.key.toLowerCase()
+      const delta:Point = key === 'arrowleft' || key === 'a' ? [-10,0] : key === 'arrowright' || key === 'd' ? [10,0] : key === 'arrowup' || key === 'w' ? [0,-8] : key === 'arrowdown' || key === 's' ? [0,8] : [0,0]
+      if (!delta[0] && !delta[1]) return
+      event.preventDefault()
+      const current = currentPosition.current
+      go([current[0]+delta[0],current[1]+delta[1]], (point,direction) => store({...progress,position:point,facing:direction}))
+    }
+    window.addEventListener('keydown',onKey)
+    return () => window.removeEventListener('keydown',onKey)
+  }, [screen,progress,scene.model,modal])
 
   function beginScreen(next: Progress) {
     stopMovement()

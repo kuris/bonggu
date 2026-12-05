@@ -19,12 +19,12 @@ export function GameScreen({episode, scene, state, position, moving, facing, ver
     : 1
   return <>
     <div className={'scene' + (scene.foreground ? ' clay-scene' : '')} aria-label={scene.name} onClick={onWalk}>
-      {scene.model ? <ThreeStation position={position} moving={moving}/> : <Bitmap className="scene-back" art={scene.background}/>}
+      {scene.model ? <ThreeStation position={position} moving={moving} facing={facing}/> : <Bitmap className="scene-back" art={scene.background}/>}
       {objects.map(object => {
         const [left,top,width,height] = object.area
         const person = object.actor ? episode.actors[object.actor] : null
         return <div key={object.id}>
-          {person && <Sprite actor={person} position={[left+width/2, top+height+2]}
+          {person && !scene.model && <Sprite actor={person} position={[left+width/2, top+height+2]}
             facing={position[0] < left+width/2 ? -1 : 1}
             zIndex={2}
             scale={scaleForY(top+height+2)}
