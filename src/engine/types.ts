@@ -11,6 +11,8 @@ export type Hotspot = { id: string; name: string; area: Area; approach: Point; h
 export type Scene = {
   name: string
   background: Asset
+  foreground?: Asset
+  model?: Asset
   music: string
   spawn: Point
   walkArea: Point[]

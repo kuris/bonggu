@@ -27,6 +27,9 @@ img{user-select:none;pointer-events:none;image-rendering:pixelated}
 .scene,.title-art{position:relative;flex:0 0 320px;overflow:hidden;background:#8a6264}
 .scene{cursor:crosshair}
 .scene-back{position:absolute;inset:0;width:100%;height:100%;object-fit:fill}
+.three-station{position:absolute;inset:0;width:640px;height:320px;z-index:0;overflow:hidden}
+.three-station canvas{display:block;width:640px;height:320px}
+.three-station>img{display:block;width:640px;height:320px;object-fit:fill}
 .hotspot{position:absolute;z-index:5;display:block;background:none;border:none;padding:0}
 .hotspot:hover,.hotspot:focus-visible{z-index:12}
 .hotspot-label{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);padding:4px 7px;white-space:nowrap;background:#1c1924;color:#ffe2a4;border:1px solid #866557;font-size:12px;opacity:0;pointer-events:none}
@@ -34,13 +37,14 @@ img{user-select:none;pointer-events:none;image-rendering:pixelated}
 .hotspot.label-right .hotspot-label{left:auto;right:2px;transform:none}
 .object-art{position:absolute;left:12px;top:6px;width:31px;height:23px}
 .ground-art:hover .object-art{filter:brightness(1.22)}
-.sprite{position:absolute;transform:translate(-50%,-96%);pointer-events:none}
+.sprite{position:absolute;transform:translate(-50%,-96%) scale(var(--sprite-scale,1));transform-origin:50% 100%;pointer-events:none}
 .sprite-shadow{position:absolute;bottom:1%;left:22%;width:59%;height:7%;background:#3f313a80;clip-path:polygon(12% 0,86% 0,100% 40%,100% 65%,90% 100%,8% 100%,0 65%,0 40%)}
 .sprite-sheet{position:absolute;inset:0;overflow:hidden}
 .sprite-sheet img{position:absolute;image-rendering:pixelated}
 .debug .hotspot{outline:1px dashed #ffcf71;background:#f3ac3a26}
 .debug-walk{position:absolute;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
 .debug-walk polygon{fill:#9afb6733;stroke:#b4ff8a;stroke-dasharray:4 4}
+.scene-foreground{position:absolute;inset:0;width:100%;height:100%;z-index:4;object-fit:fill;pointer-events:none}
 .dialogue{height:40px;flex:0 0 40px;display:flex;align-items:center;gap:8px;padding:0 12px;background:#25202b;border-top:1px solid #75524e;border-bottom:1px solid #45343e}
 .dialogue-line{display:flex;flex:1;align-items:baseline;min-width:0;gap:10px;font-size:14px;line-height:1.18;color:#fcdfb1}
 .dialogue-line b{white-space:nowrap;color:#b9c0af}
@@ -253,6 +257,10 @@ body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 .modern-episode .scene-back,.modern-episode .ending .scene-back,.modern-episode .landing-hero .scene-back,.modern-episode .media-window img,.modern-episode .media-thumb img{image-rendering:auto;backface-visibility:hidden;transform:translateZ(0)}
 .modern-episode .scene-back{filter:saturate(.9) contrast(1.035) brightness(1.015)}
 .modern-episode .scene::after{background:linear-gradient(180deg,#07141d12 0%,transparent 42%,#06131ed0 100%),linear-gradient(90deg,#07131d33,transparent 35%,#07131d2b)}
+.clay-episode .scene-back{filter:saturate(.72) contrast(1.08) brightness(.94);}
+.clay-episode .scene::after{background:radial-gradient(ellipse at 72% 26%,#f3c87920 0,transparent 25%),linear-gradient(180deg,#07141d12 0%,transparent 45%,#06131db8 100%);z-index:1}
+.clay-episode .sprite-sheet img{image-rendering:auto;filter:saturate(.84) contrast(1.05) drop-shadow(0 2px 2px #07101888)}
+.clay-episode .sprite-shadow{background:#11191d88;filter:blur(1px)}
 .modern-episode .dialogue-line,.modern-episode .sentence,.modern-episode .controls,.modern-episode .status,.modern-episode .utility,.modern-episode .dos{font-family:"Avenir Next","Noto Sans KR","Helvetica Neue",sans-serif}
 .modern-episode .dialogue-line{letter-spacing:.015em}
 .modern-episode .dialogue-line b,.modern-episode .dialogue-line .bonggu-name{font-family:"Iowan Old Style","Baskerville","Noto Serif KR",serif;font-weight:700}

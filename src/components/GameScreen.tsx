@@ -2,6 +2,7 @@ import type { MouseEvent } from 'react'
 import { verbs, type Episode, type Hotspot, type Line, type Point, type Progress, type Scene, type Verb } from '../engine/types'
 import { visibleObjects } from '../engine/game'
 import { Bitmap, Sprite } from './Art'
+import { ThreeStation } from './ThreeStation'
 
 const speaker = (line:Line) => line.speaker ? <b className={line.speaker === '봉구' ? 'bonggu-name' : ''}>{line.speaker}</b> : null
 
@@ -13,9 +14,12 @@ export function GameScreen({episode, scene, state, position, moving, facing, ver
 }) {
   const objects = visibleObjects(scene, state)
   const line = state.dialogue?.lines[state.dialogue.index] ?? state.lastLine
+  const scaleForY = (y:number) => scene.perspective
+    ? scene.perspective.far + ((Math.max(214, Math.min(299,y)) - 214) / 85) * (scene.perspective.near - scene.perspective.far)
+    : 1
   return <>
-    <div className="scene" aria-label={scene.name} onClick={onWalk}>
-      <Bitmap className="scene-back" art={scene.background}/>
+    <div className={'scene' + (scene.foreground ? ' clay-scene' : '')} aria-label={scene.name} onClick={onWalk}>
+      {scene.model ? <ThreeStation position={position} moving={moving}/> : <Bitmap className="scene-back" art={scene.background}/>}
       {objects.map(object => {
         const [left,top,width,height] = object.area
         const person = object.actor ? episode.actors[object.actor] : null
@@ -23,6 +27,7 @@ export function GameScreen({episode, scene, state, position, moving, facing, ver
           {person && <Sprite actor={person} position={[left+width/2, top+height+2]}
             facing={position[0] < left+width/2 ? -1 : 1}
             zIndex={2}
+            scale={scaleForY(top+height+2)}
             mode={state.dialogue?.actor === object.actor && line.speaker !== '봉구' ? 'talk' : 'idle'}/>}
           <button className={'hotspot' + (object.art ? ' ground-art' : '') + (left+width > 580 ? ' label-right' : '') + (guide?.target === object.id ? ' guided-target' : '')}
             aria-label={object.name} type="button" style={{left,top,width,height}}
@@ -34,8 +39,10 @@ export function GameScreen({episode, scene, state, position, moving, facing, ver
           </button>
         </div>
       })}
-      <Sprite actor={episode.player} position={position} facing={facing} zIndex={position[1] > 230 ? 3 : 1}
-        mode={moving ? 'walk' : state.dialogue && line.speaker === '봉구' ? 'talk' : 'idle'}/>
+      {!scene.model && <Sprite actor={episode.player} position={position} facing={facing} zIndex={position[1] > 230 ? 3 : 1}
+        scale={scaleForY(position[1])}
+        mode={moving ? 'walk' : state.dialogue && line.speaker === '봉구' ? 'talk' : 'idle'}/>}
+      {scene.foreground && <Bitmap className="scene-foreground" art={scene.foreground}/>}
       {debug && <svg className="debug-walk" viewBox="0 0 640 320" aria-hidden="true"><polygon points={scene.walkArea.map(point => point.join(',')).join(' ')}/></svg>}
     </div>
     <div className="dialogue">

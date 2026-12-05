@@ -69,7 +69,8 @@ export const ep01: Episode = {
   player:{idle:asset('characters/ep01-modern/bonggu.png','bonggu-idle.png'), walk:asset('characters/ep01-modern/bonggu-walk.png','bonggu-walk.png'), talk:asset('characters/ep01-modern/bonggu.png','bonggu-talk.png'), frames:4, size:[78,122]},
   actors:{stationmaster:{idle:asset('characters/ep01-modern/stationmaster.png','master-idle.png'), talk:asset('characters/ep01-modern/stationmaster.png','master-talk.png'), size:[82,142]}},
   scenes:{station:{
-    name:'청산역', background:asset('backgrounds/ep01/modern/station.png','station.png'),
+    name:'청산역', background:asset('backgrounds/ep01/clay/station-clay.png','station.png'),
+    foreground:asset('backgrounds/ep01/clay/station-foreground.svg'), model:asset('3d/ep01/chungsan-station.glb'), perspective:{far:.82,near:1.08},
     music:'/assets/music/station.ogg', spawn:[164,271], walkArea:[[51,214],[578,214],[614,299],[26,299]], objects,
   },shop:{name:'삼천상회',background:asset('backgrounds/ep01/modern/shop.png','station.png'),
     music:'/assets/music/station.ogg',spawn:[110,270],walkArea:[[30,216],[612,216],[628,299],[19,299]],objects:shopObjects},
