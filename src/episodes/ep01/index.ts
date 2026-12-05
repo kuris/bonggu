@@ -66,7 +66,7 @@ export const ep01: Episode = {
   date:'1988.09.16', start:'station', opening:'arrival',
   ending:{title:'청산역의 마지막 승차권', text:'약도를 챙긴 봉구는 삼천상회가 있는 마을로 향했다.', foot:'그날 자정, 청산역에는 열차가 왔을까?'},
   initialItems:['coin'],
-  player:{idle:asset('characters/ep01-modern/bonggu.png','bonggu-idle.png'), walk:asset('characters/ep01-modern/bonggu.png','bonggu-walk.png'), talk:asset('characters/ep01-modern/bonggu.png','bonggu-talk.png'), frames:1, size:[78,122]},
+  player:{idle:asset('characters/ep01-modern/bonggu.png','bonggu-idle.png'), walk:asset('characters/ep01-modern/bonggu-walk.png','bonggu-walk.png'), talk:asset('characters/ep01-modern/bonggu.png','bonggu-talk.png'), frames:4, size:[78,122]},
   actors:{stationmaster:{idle:asset('characters/ep01-modern/stationmaster.png','master-idle.png'), talk:asset('characters/ep01-modern/stationmaster.png','master-talk.png'), size:[82,142]}},
   scenes:{station:{
     name:'청산역', background:asset('backgrounds/ep01/modern/station.png','station.png'),

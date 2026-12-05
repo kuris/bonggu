@@ -149,8 +149,8 @@ input[type="range"],input[type="checkbox"]{accent-color:#db9166}
 .modern-episode .guided-target{background:#d3a65722;box-shadow:inset 0 0 0 2px #f6d28b,0 0 24px #f1c36c55}
 .modern-episode .guided-target::after{border:0;box-shadow:none}
 .modern-episode .sprite{filter:drop-shadow(0 6px 5px #06111a88)}
-.modern-episode .sprite-moving .sprite-sheet{animation:modern-walk-bob 320ms ease-in-out infinite}
-.modern-episode .sprite-moving .sprite-shadow{animation:modern-walk-shadow 320ms ease-in-out infinite}
+.modern-episode .sprite-moving .sprite-sheet{animation:modern-walk-bob 520ms ease-in-out infinite}
+.modern-episode .sprite-moving .sprite-shadow{animation:modern-walk-shadow 520ms ease-in-out infinite}
 @keyframes modern-walk-bob{
   0%,100%{transform:translateY(0) scaleX(1)}
   50%{transform:translateY(-2px) scaleX(1)}
