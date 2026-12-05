@@ -39,5 +39,7 @@ for p,idx,material in primitives:
     ia=len(accessors); accessors.append({'bufferView':iv,'componentType':5125,'count':len(idx),'type':'SCALAR'}); gltf_primitives.append({'attributes':{'POSITION':pa},'indices':ia,'material':material})
 nodes=[{'name':'StationVisual','mesh':0}]+[node for node in nodes if 'extras' in node]
 doc={'asset':{'version':'2.0','generator':'Bonggu GLB multi-material builder'},'scene':0,'scenes':[{'nodes':list(range(len(nodes)))}],'nodes':nodes,'meshes':[{'primitives':gltf_primitives}],'materials':[{'name':n,'doubleSided':True,'pbrMetallicRoughness':{'baseColorFactor':c,'roughnessFactor':.84}} for n,c in materials],'buffers':[{'byteLength':len(binary)}],'bufferViews':views,'accessors':accessors}
-j=pad(json.dumps(doc,separators=(',',':')).encode()); total=12+8+len(j)+8+len(binary); glb=struct.pack('<4sII',b'glTF',2,total)+struct.pack('<I4s',len(j),b'JSON')+j+struct.pack('<I4s',len(binary),b'BIN\0')+binary
+json_bytes=json.dumps(doc,separators=(',',':')).encode()
+j=json_bytes + b' ' * ((4-len(json_bytes)%4)%4)
+total=12+8+len(j)+8+len(binary); glb=struct.pack('<4sII',b'glTF',2,total)+struct.pack('<I4s',len(j),b'JSON')+j+struct.pack('<I4s',len(binary),b'BIN\0')+binary
 OUT.parent.mkdir(parents=True,exist_ok=True); OUT.write_bytes(glb); print(f'Wrote {OUT} ({len(glb)/1024:.1f} KB, {len(primitives)} primitives)')
