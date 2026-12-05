@@ -12,8 +12,8 @@ export function ThreeStation({position, moving}: {position:Point; moving:boolean
     if (!host.current) return
     const root = host.current
     const scene = new THREE.Scene(); scene.background = new THREE.Color('#091015')
-    const camera = new THREE.OrthographicCamera(-9,9,4.5,-4.5,.1,100)
-    camera.position.set(10,-14,10); camera.lookAt(0,0,1)
+    const camera = new THREE.OrthographicCamera(-8.8,8.8,4.4,-4.4,.1,100)
+    camera.position.set(7.2,-20,6.4); camera.lookAt(0,0.8,1.35)
     let renderer: THREE.WebGLRenderer
     try { renderer = new THREE.WebGLRenderer({antialias:true, alpha:false}) }
     catch { setSupported(false); return }
