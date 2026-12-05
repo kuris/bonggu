@@ -9,25 +9,43 @@ export function TitleScreen({episode, resume, onStart, onResume, onEpisodes, onM
   episode:Episode; resume:boolean; onStart:()=>void; onResume:()=>void; onEpisodes:()=>void; onModal:(modal:Modal)=>void;
 }) {
   return <>
-    <div className="title-art">
+    <div className="title-art landing-hero">
       <Bitmap art={episode.scenes[episode.start].background} className="scene-back"/>
       <div className="title-dim"/>
+      <div className="landing-fog landing-fog-a"/>
+      <div className="landing-fog landing-fog-b"/>
+      <div className="landing-stars" aria-hidden="true">✦　·　✧　　·　✦　　·　✧</div>
+      <div className="landing-brand"><span className="brand-mark">BG</span><span>BONGGU ADVENTURE / LOCAL ENGINE</span></div>
       <div className="title-layout">
-        <div className="title-year">BONGGU 77</div>
+        <div className="title-year">A SMALL NIGHT ADVENTURE</div>
         <h1><span>77년생</span><strong>김봉구</strong></h1>
-        <div className="episode-title"><span>EP.{episode.number} / {episode.year}</span><b>{episode.title}</b></div>
+        <p className="title-lead">낡은 역, 자정에 출발하는 열차,<br/>그리고 할머니가 숨겨 둔 마지막 심부름.</p>
+        <div className="episode-title"><span>EP.{episode.number} / {episode.year} · {episode.date}</span><b>{episode.title}</b></div>
+        <p className="title-copy">1988년 9월 16일 저녁. 봉구는 청산역에서 이상한 승차권 한 장을 줍는다. 시간표에는 없는 자정 열차의 흔적을 따라, 역무원과 삼천상회의 비밀을 찾아가자.</p>
       </div>
-      <span className="title-location">{episode.date} · {episode.scenes[episode.start].name}</span>
+      <div className="landing-media" aria-label="EP01 장면 미리보기">
+        <div className="media-window">
+          <Bitmap art={episode.scenes[episode.start].background} />
+          <div className="media-caption"><span>SCENE 01</span><b>{episode.scenes[episode.start].name}</b></div>
+          <div className="media-play">▶</div>
+        </div>
+        <div className="media-thumbs">
+          {(['station','shop','platform'] as const).map((id,index) => <div className={'media-thumb '+(index === 0 ? 'selected' : '')} key={id}>
+            <Bitmap art={episode.scenes[id].background}/><span>{String(index+1).padStart(2,'0')}</span>
+          </div>)}
+        </div>
+        <div className="music-card"><span className="music-disc">◉</span><span><b>LOCAL MUSIC</b><small>청산역의 밤 · title.ogg</small></span><i>♪</i></div>
+      </div>
     </div>
     <div className="title-controls">
       <div className="title-menu">
-        <button type="button" className="dos primary" onClick={onStart}>새로운 게임</button>
-        <button type="button" className="dos" onClick={onResume} disabled={!resume}>이어하기</button>
-        <button type="button" className="dos" onClick={onEpisodes}>에피소드 선택</button>
-        <button type="button" className="dos" onClick={() => onModal('settings')}>환경설정</button>
-        <button type="button" className="dos" onClick={() => onModal('credits')}>제작 정보</button>
+        <button type="button" className="dos primary" onClick={onStart}><span>새로운 게임</span><small>EP.01 시작</small></button>
+        <button type="button" className="dos" onClick={onResume} disabled={!resume}><span>이어하기</span><small>{resume ? '저장된 이야기' : '저장 없음'}</small></button>
+        <button type="button" className="dos" onClick={onEpisodes}><span>에피소드 선택</span><small>전체 이야기 보기</small></button>
+        <button type="button" className="dos utility-menu" onClick={() => onModal('settings')}>⚙ 설정</button>
+        <button type="button" className="dos utility-menu" onClick={() => onModal('credits')}>ⓘ 제작 정보</button>
       </div>
-      <p>표시된 대상을 누르거나, 명령어를 직접 고르세요.</p>
+      <p className="title-footnote">표시된 대상을 누르거나 명령어를 직접 고르세요 · 대화/음악/효과음은 모두 로컬 자산으로 재생됩니다</p>
     </div>
   </>
 }
