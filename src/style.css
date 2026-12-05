@@ -129,3 +129,52 @@ input[type="range"],input[type="checkbox"]{accent-color:#db9166}
 .guided-target .hotspot-label{opacity:1;z-index:1;color:#ffe5a6}
 .slot.guided-slot{border-color:#ecc184;background:#50323d}
 .setting-tail label+label{margin-top:6px}
+
+/* EP.01 modern vertical-slice presentation: the original 640x320 interaction
+   model remains intact, while the visual layer becomes cinematic and touchable. */
+.modern-episode{--dark:#0d1620;--well:#101b27;--edge:#284659;--edge-lit:#5d9eb0;--cream:#edf4ee;--gold:#f4c878;--muted:#a9c2c7;--rose:#e59374}
+.modern-episode img{image-rendering:auto}
+.modern-episode .status{background:linear-gradient(90deg,#0c1722eF,#162b38eF);border-bottom-color:#3f7180;backdrop-filter:blur(8px)}
+.modern-episode .status-copy,.modern-episode .utilities{gap:8px}
+.modern-episode .status-copy strong{color:#f3c979;letter-spacing:.16em}
+.modern-episode .status-location,.modern-episode .score{color:#c8e2df}
+.modern-episode .utility{border-radius:999px;color:#cde5e2;background:#15314099;padding:0 8px}
+.modern-episode .utility:hover,.modern-episode .utility[aria-pressed="true"]{border-color:#79b8c0;background:#224c5a;color:#fff2c9}
+.modern-episode .scene{background:#152633;cursor:default}
+.modern-episode .scene::after{content:"";position:absolute;left:0;right:0;bottom:0;height:82px;z-index:1;pointer-events:none;background:linear-gradient(transparent,rgba(6,14,21,.45))}
+.modern-episode .scene-back{object-fit:cover}
+.modern-episode .hotspot{border-radius:10px}
+.modern-episode .hotspot:hover,.modern-episode .hotspot:focus-visible{background:#8dd0d31c;box-shadow:inset 0 0 0 1px #b6e4dc66,0 0 20px #7ad6d833}
+.modern-episode .hotspot-label{border:1px solid #8dc9c7;background:#102430eF;color:#f2e6bf;border-radius:7px;padding:5px 9px;box-shadow:0 6px 18px #07141dcc;font-size:11px}
+.modern-episode .guided-target{background:#d3a65722;box-shadow:inset 0 0 0 2px #f6d28b,0 0 24px #f1c36c55}
+.modern-episode .guided-target::after{border:0;box-shadow:none}
+.modern-episode .sprite{filter:drop-shadow(0 6px 5px #06111a88)}
+.modern-episode .dialogue{height:54px;flex-basis:54px;padding:0 14px;background:linear-gradient(90deg,#10222eF2,#152f38F2);border-top-color:#4f8f98;border-bottom-color:#274b58;backdrop-filter:blur(8px)}
+.modern-episode .dialogue-line{font-size:14px;line-height:1.3;color:#eef3e8;gap:11px}
+.modern-episode .dialogue-line b{color:#9ed9d2}
+.modern-episode .dialogue-line .bonggu-name{color:#f4c878}
+.modern-episode .dialogue-next{border-radius:999px;background:#d8a962;color:#17232a;border:0;box-shadow:none;padding:5px 10px!important}
+.modern-episode .controls{height:82px;flex-basis:82px;grid-template-rows:16px 58px;padding:4px 12px 4px;background:linear-gradient(#0e1b25,#0a141d)}
+.modern-episode .sentence{color:#d6e6dd;font-size:11px}
+.modern-episode .prompt-mark{color:#f0bf6f}
+.modern-episode .verb-grid{gap:4px}
+.modern-episode .dos{border-radius:7px;border:1px solid #3c6873;background:#162c38;color:#d8ece5;box-shadow:inset 0 0 0 1px #234452}
+.modern-episode .dos:hover{background:#224a57;border-color:#80c2c3}
+.modern-episode .dos:active,.modern-episode .dos[aria-pressed="true"]{background:#bd8855;color:#17242a;border-color:#f3d092}
+.modern-episode .verb{font-size:11px}
+.modern-episode .verb small{color:#78a8af}
+.modern-episode .slot{border-radius:8px;background:#10232e;border-color:#1d4654;box-shadow:inset 0 0 0 1px #193542}
+.modern-episode .slot:not(:disabled):hover,.modern-episode .slot[aria-pressed="true"]{border-color:#f0c879;background:#254652}
+.modern-episode .slot.guided-slot{border-color:#f0c879;background:#503e2d}
+.modern-episode .title-dim{background:linear-gradient(90deg,#081722b3,#0817222e)}
+.modern-episode .title-layout{background:#0b1b25d9;border-color:#6da4a2;box-shadow:4px 4px #071018aa;border-radius:12px}
+.modern-episode .title-year,.modern-episode .overline{color:#8ed2ca}
+.modern-episode .title-layout h1{ text-shadow:3px 3px #163847; }
+.modern-episode .title-layout h1 span{color:#9ddbd1}
+.modern-episode .title-layout h1 strong{color:#f5d58c}
+.modern-episode .episode-title{border-top-color:#315b66}
+.modern-episode .episode-title span{color:#e8b86e}
+.modern-episode .episode-title b{color:#e8f0dd}
+.modern-episode .title-location{border-color:#5d9da0;background:#10232de8;color:#e9d49d;border-radius:999px}
+.modern-episode .title-controls{background:#0c1822;border-top-color:#315d68}
+.modern-episode .title-menu .dos{border-radius:9px}

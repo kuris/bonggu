@@ -308,10 +308,11 @@ export default function App() {
 
   const target = hover ?? lastTarget
   const muted = channels.every(channel => settings.muted[channel])
+  const modernEpisode = episode.id === 'ep01'
 
   return <main className="cabinet" ref={viewport} onPointerDownCapture={activate} onKeyDown={keyDown}>
     <div className="game-wrap" style={{width:640*scale,height:480*scale}}>
-      <div className={`monitor ${settings.crt?'crt':''} ${debug?'debug':''}`} style={{transform:`scale(${scale})`}}>
+      <div className={`monitor ${modernEpisode?'modern-episode':''} ${settings.crt?'crt':''} ${debug?'debug':''}`} style={{transform:`scale(${scale})`}}>
         <div className="game-base" inert={Boolean(modal)}>
           <header className="status">
             <div className="status-copy">{screen === 'title' ? <strong>BONGGU 77</strong> : <><time>{episode.date}</time><span className="status-location">{scene.name}</span></>}</div>
